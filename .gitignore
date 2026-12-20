@@ -1,0 +1,5 @@
+node_modules/
+.bun/
+.tmp/
+workerd/worker.js
+workerd/worker.js.map
